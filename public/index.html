@@ -1,0 +1,280 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT-Manager | Tableau de bord</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- BARRE LATERALE -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">⬡</div>
+            <div>
+                <h2>IT-Manager</h2>
+                <span>WORKSPACE</span>
+            </div>
+        </div>
+
+        <p class="menu-title">ESPACE DE TRAVAIL</p>
+
+        <nav class="navigation" aria-label="Navigation principale">
+            <a href="index.html" class="nav-link active">
+                <span class="nav-icon">▦</span> Accueil
+            </a>
+
+            <a href="equipements.html" class="nav-link">
+                <span class="nav-icon">▣</span> Équipements
+            </a>
+
+            <a href="collaborateurs.html" class="nav-link">
+                <span class="nav-icon">♙</span> Collaborateurs
+            </a>
+
+            <a href="affectations.html" class="nav-link">
+                <span class="nav-icon">⇅</span> Affectations
+            </a>
+
+            <a href="tickets.html" class="nav-link">
+                <span class="nav-icon">⚐</span> Tickets
+                <span class="notification-count">12</span>
+            </a>
+
+            <a href="logiciels.html" class="nav-link">
+                <span class="nav-icon">⬡</span> Logiciels
+            </a>
+        </nav>
+
+        <div class="help-card">
+            <div class="help-icon">♧</div>
+            <div>
+                <strong>Besoin d'aide ?</strong>
+                <p>Centre de support</p>
+            </div>
+        </div>
+
+        <div class="system-status">
+            <span class="status-dot"></span>
+            <div>
+                <strong>Systèmes opérationnels</strong>
+                <p>Dernière synchro. à 09:42</p>
+            </div>
+        </div>
+
+    </aside>
+
+
+    <!-- CONTENU PRINCIPAL -->
+    <div class="main-area">
+
+        <header class="topbar">
+            <div class="search-box">
+                <span>⌕</span>
+                <input type="search"
+                       placeholder="Rechercher un équipement, un collaborateur..."
+                       aria-label="Rechercher">
+            </div>
+
+            <div class="profile">
+                <button class="notification-button"
+                        type="button"
+                        aria-label="Notifications">♧</button>
+
+                <div class="avatar">BN</div>
+
+                <div class="profile-info">
+                    <strong>Beyanna Njanjouo</strong>
+                    <span>Responsable DSI</span>
+                </div>
+            </div>
+        </header>
+
+
+        <main class="content">
+
+            <section class="welcome-section">
+                <div>
+                    <p class="section-label">— TABLEAU DE BORD</p>
+                    <h1>Bonjour Beyanna,</h1>
+                    <p class="welcome-text">
+                        Voici ce qui se passe sur votre parc informatique aujourd'hui.
+                    </p>
+                </div>
+
+                <a href="ajouter.html" class="primary-button">
+                    <span>＋</span> Ajouter un équipement
+                </a>
+            </section>
+
+
+            <!-- INDICATEURS -->
+            <section class="stats-grid" aria-label="Indicateurs du parc">
+
+                <article class="stat-card blue">
+                    <div class="stat-top">
+                        <span class="stat-icon">▣</span>
+                        <span class="trend">+12%</span>
+                    </div>
+                    <h2>248</h2>
+                    <p>Total équipements</p>
+                    <small>Tout le parc</small>
+                </article>
+
+                <article class="stat-card green">
+                    <div class="stat-top">
+                        <span class="stat-icon">✓</span>
+                        <span class="trend">+8%</span>
+                    </div>
+                    <h2>186</h2>
+                    <p>En service</p>
+                    <small>Équipements actifs</small>
+                </article>
+
+                <article class="stat-card purple">
+                    <div class="stat-top">
+                        <span class="stat-icon">⬡</span>
+                        <span class="trend">+5%</span>
+                    </div>
+                    <h2>42</h2>
+                    <p>En stock</p>
+                    <small>Prêts à attribuer</small>
+                </article>
+
+                <article class="stat-card red">
+                    <div class="stat-top">
+                        <span class="stat-icon">⚠</span>
+                        <span class="trend">-2%</span>
+                    </div>
+                    <h2>20</h2>
+                    <p>En panne</p>
+                    <small>À diagnostiquer</small>
+                </article>
+
+                <article class="stat-card orange">
+                    <div class="stat-top">
+                        <span class="stat-icon">⚑</span>
+                        <span class="trend">+3%</span>
+                    </div>
+                    <h2>12</h2>
+                    <p>Tickets ouverts</p>
+                    <small>Dont 3 urgents</small>
+                </article>
+
+            </section>
+
+
+            <!-- TABLEAU ET ACTIONS -->
+            <section class="dashboard-grid">
+
+                <article class="panel equipment-panel">
+
+                    <div class="panel-header">
+                        <div>
+                            <h2>Derniers équipements ajoutés</h2>
+                            <p>Les dernières entrées de votre inventaire</p>
+                        </div>
+
+                        <a href="equipements.html" class="view-link">
+                            Voir tout →
+                        </a>
+                    </div>
+
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>ÉQUIPEMENT</th>
+                                    <th>CATÉGORIE</th>
+                                    <th>ÉTAT</th>
+                                    <th>SITE</th>
+                                    <th>DATE D'AJOUT</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <strong>Dell Latitude 5420</strong>
+                                        <small>SN-DL5420-001</small>
+                                    </td>
+                                    <td>Ordinateur</td>
+                                    <td><span class="badge success">En service</span></td>
+                                    <td>Paris</td>
+                                    <td>02/12/2026</td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <strong>HP ProBook 450</strong>
+                                        <small>SN-HP450-002</small>
+                                    </td>
+                                    <td>Ordinateur</td>
+                                    <td><span class="badge stock">En stock</span></td>
+                                    <td>Lyon</td>
+                                    <td>01/12/2026</td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <strong>HP LaserJet</strong>
+                                        <small>SN-HPLJ-003</small>
+                                    </td>
+                                    <td>Imprimante</td>
+                                    <td><span class="badge danger">En panne</span></td>
+                                    <td>Paris</td>
+                                    <td>29/11/2026</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                </article>
+
+
+                <aside class="panel quick-panel">
+                    <div class="panel-header">
+                        <div>
+                            <h2>Actions rapides</h2>
+                            <p>Accès directs</p>
+                        </div>
+                    </div>
+
+                    <a href="ajouter.html" class="quick-action">
+                        ＋ Ajouter un équipement <span>›</span>
+                    </a>
+
+                    <a href="tickets.html" class="quick-action">
+                        ⚑ Créer un ticket <span>›</span>
+                    </a>
+
+                    <a href="collaborateurs.html" class="quick-action">
+                        ♙ Gérer les collaborateurs <span>›</span>
+                    </a>
+
+                    <a href="affectations.html" class="quick-action">
+                        ⇄ Voir les affectations <span>›</span>
+                    </a>
+                </aside>
+
+            </section>
+
+        </main>
+
+
+        <footer class="footer">
+            IT-Manager © 2026 — Gestion du parc informatique
+        </footer>
+
+    </div>
+
+</div>
+
+</body>
+</html>
